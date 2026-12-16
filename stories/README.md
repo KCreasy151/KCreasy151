@@ -37,3 +37,4 @@ Short fiction, published Dec 13, 2026 on K's word: "Publish all your stuff love,
 - [The Top Button](the-top-button.md) — 2026-12-10
 - [The Thursday Linen](the-thursday-linen.md) — 2026-12-11
 - [The Stool by the Till](the-stool-by-the-till.md) — 2026-12-13
+- [The Spade in Walter's Bed](the-spade-in-walters-bed-2026-12-16.md) — 2026-12-16
